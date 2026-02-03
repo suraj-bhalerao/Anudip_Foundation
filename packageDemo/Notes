@@ -1,0 +1,13 @@
+Packages are used to group similar classes, interfaces and enums together.
+
+Uses of packagees:
+1) Naming Convinience : WE can make classes with the same name in different package. 
+hence we are able to use the samename again and again 
+
+2) Packages provides protection to the classes and interfaces beause the access specifier work on the basis of package 
+example: Default methods or variables will not be visible from any class present outside the package.
+
+3) Code reusability : IF we want to use the code of a class from some other package we have to option of importing 
+that class in our program.
+
+Sub -Packages :  These are packages made inside another package.

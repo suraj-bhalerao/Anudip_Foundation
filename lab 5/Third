@@ -1,0 +1,13 @@
+difference between method and constructor: 
+
+|----------------------------------------------------------------|--------------------------------------------------|
+| Constructor                    								 | Method                             				|														
+|----------------------------------------------------------------|--------------------------------------------------|
+| Initializes objects during creation 							 | Provides behavior or actions for objects. 		|
+| Same as the class name          								 | Any valid name.                      			|
+| No return type							                     | Can have various return types.(public,private,.. |
+| Automatically called on object creation 						 | Explicitly called by the programmer. 			|
+| Can be overloaded with different parameter lists 				 | Can be overloaded with different parameter lists.|
+| Generated if no constructors are defined, but not once defined | No default methods are generated. 				|
+| Automatically during object creation 							 | Explicitly in code after object creation. 		|
+|----------------------------------------------------------------|--------------------------------------------------|
