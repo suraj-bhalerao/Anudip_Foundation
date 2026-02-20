@@ -1,4 +1,4 @@
-# Anudip Foundation - Capgemini Affiliate Projects
+# Anudip Foundation - Capgemini Affiliate Projects -- 
 
 This repository contains a comprehensive collection of Java programming exercises, projects, and demonstrations completed as part of the Anudip Foundation course affiliated with Capgemini. It covers fundamental concepts, advanced topics, and practical applications in Java development.
 
@@ -80,3 +80,9 @@ This repository is for educational purposes. Feel free to explore, learn, and mo
 
 ## License
 This project is part of the Anudip Foundation curriculum and is intended for learning purposes.
+## Repository Notes
+
+- Last reviewed: 2026-02-20
+- Scope: learning and practice focused implementation
+- Suggested next update: add setup/run steps for new contributors
+
